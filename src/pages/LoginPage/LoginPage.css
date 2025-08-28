@@ -1,3 +1,139 @@
-h1{
-    color:blue;
+
+body {
+  margin: 0;
+  padding: 0;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: linear-gradient(135deg, #a8edea, #00b3b3);
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+.welcome-img {
+  width: 120px;          /* tamaño base */
+  height: auto;          /* mantiene proporción */
+  margin-bottom: 15px;   /* espacio debajo */
+  display: block;
+  margin-left: auto;
+  margin-right: auto;    /* centra la imagen */
+  border-radius: 50%;    /* círculo (opcional) */
+  box-shadow: 0px 4px 12px rgba(0, 0, 0, 0.2); /* sombra elegante */
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.welcome-img:hover {
+  transform: scale(1.05); /* zoom suave al pasar el mouse */
+  box-shadow: 0px 6px 16px rgba(0, 0, 0, 0.3);
+}
+
+/* Caja del login */
+.login-container {
+  width: 100%;
+  max-width: 480px; /* más ancho */
+  margin: 60px auto;
+  padding: 50px; /* más espacio interno */
+  background: #ffffff;
+  border-radius: 18px;
+  box-shadow: 0 8px 28px rgba(0, 128, 128, 0.25);
+  text-align: center;
+  animation: fadeIn 0.8s ease-in-out;
+}
+
+/* Título */
+.login-container h2 {
+  margin-bottom: 25px;
+  font-size: 26px;
+  color: #006d6d; /* Verde agua fuerte */
+  font-weight: 600;
+}
+
+/* Formulario */
+.login-form {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+/* Inputs */
+.login-form input {
+  padding: 14px 16px;
+  border: 1px solid #a0dcdc;
+  border-radius: 12px;
+  outline: none;
+  font-size: 15px;
+  transition: all 0.3s ease;
+}
+
+.login-form input:focus {
+  border-color: #009999;
+  box-shadow: 0 0 6px rgba(0, 153, 153, 0.3);
+}
+
+/* Botón Ingresar */
+.login-form button {
+  padding: 14px;
+  background: linear-gradient(135deg, #00b3b3, #009999);
+  color: #ffffff;
+  font-size: 17px;
+  font-weight: bold;
+  border: none;
+  border-radius: 14px;
+  cursor: pointer;
+  transition: background 0.3s ease, transform 0.2s ease;
+}
+
+.login-form button:hover {
+  background: linear-gradient(135deg, #009999, #007a7a);
+  transform: translateY(-2px);
+}
+
+.login-form button:active {
+  transform: scale(0.97);
+}
+
+/* Texto para registro */
+.register-text {
+  margin-top: 25px;
+  font-size: 15px;
+  color: #444;
+}
+
+/* Botón de registro */
+.register-btn {
+  background: none;
+  border: none;
+  color: #00a3a3;
+  font-weight: 600;
+  cursor: pointer;
+  transition: color 0.3s ease;
+}
+
+.register-btn:hover {
+  color: #007777;
+  text-decoration: underline;
+}
+
+/* Animación de entrada */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(-15px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Responsive */
+@media (max-width: 500px) {
+  .login-container {
+    margin: 40px 20px;
+    padding: 25px;
+    max-width: 95%;
+  }
+
+  .login-container h2 {
+    font-size: 22px;
+  }
 }
